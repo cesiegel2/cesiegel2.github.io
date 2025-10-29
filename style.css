@@ -1,0 +1,26 @@
+/* Minimal stylesheet meeting LIS351 requirements */
+:root { --maxw: 980px; --bg: #fffbea; }
+* { box-sizing: border-box; }
+html { font-size: 18px; }
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif; /* non-default serif with serif fallback */
+  background: var(--bg); /* required background color */
+  color: #222;
+  line-height: 1.6;
+}
+.wrapper { max-width: var(--maxw); margin: 0 auto; padding: 1.25rem; background:#fff; } /* spacing around content */
+header { padding-bottom:.5rem; border-bottom:1px solid #eee; }
+nav { display:flex; gap:.5rem; flex-wrap:wrap; margin-top:.6rem; }
+nav a { text-decoration:none; padding:.35rem .6rem; border:1px solid #eee; border-radius:.5rem; }
+nav a[aria-current="page"] { background:#fde68a; }
+h1 { font-variant: small-caps; }
+.emph { font-weight:700; }     /* styled element 1 */
+.note { font-style: italic; }  /* styled element 2 */
+.big { font-size:1.15rem; }    /* styled element 3 */
+.small { font-size:.9rem; }    /* styled element 4 */
+.grid-two { display:grid; grid-template-columns: 1fr 1fr; gap:1rem; align-items:start; } /* unique layout */
+.card { border:1px solid #eee; border-radius:.75rem; padding:1rem; }
+figure { margin:1rem 0; }
+figcaption { font-size:.9rem; color:#555; }
+footer { margin-top:1.5rem; padding-top:.75rem; border-top:1px solid #eee; font-size:.9rem; }
